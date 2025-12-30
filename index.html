@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harish S | BIT Portfolio</title>
+<style>
+:root {
+  --primary: #2563eb;
+  --bg: #ffffff; /* changed background to white */
+  --card: #f3f4f6; /* light gray for cards */
+  --text: #111827; /* dark text for readability */
+  --muted: #6b7280;
+  --shadow: rgba(0,0,0,0.1);
+}
+* { margin:0; padding:0; box-sizing:border-box; scroll-behavior: smooth; }
+body {
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height:1.6;
+}
+
+/* Header */
+header {
+  position: sticky; top:0; z-index:10;
+  backdrop-filter:blur(10px);
+  background: rgba(255,255,255,0.95);
+  border-bottom:1px solid #e5e7eb;
+}
+nav {
+  max-width:1100px; margin:auto; padding:1rem;
+  display:flex; justify-content:space-between; align-items:center;
+}
+nav ul { display:flex; gap:1rem; list-style:none; }
+nav a:hover { color: var(--primary); transition:0.3s; }
+
+/* Hero */
+.hero {
+  min-height:80vh; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center;
+}
+.hero img {
+  width:150px; height:150px; border-radius:50%; border:3px solid var(--primary);
+  margin-bottom:1rem;
+}
+.hero h1 { font-size:clamp(2.5rem,6vw,4rem); color: var(--primary); margin-bottom:0.5rem; }
+.hero p { color: var(--muted); max-width:600px; }
+.btn {
+  display:inline-block; margin-top:1.5rem; padding:0.75rem 1.5rem; border-radius:0.75rem;
+  background: var(--primary); color:#fff; font-weight:600;
+  box-shadow:0 4px 15px var(--shadow); transition:0.3s;
+}
+.btn:hover { transform: translateY(-3px); box-shadow:0 6px 20px var(--shadow); }
+
+/* Sections */
+section { max-width:1100px; margin:auto; padding:4rem 1rem; }
+section h2 { font-size:2rem; margin-bottom:1.5rem; color:var(--primary); }
+
+/* Grid & Cards */
+.grid { display:grid; gap:1.5rem; }
+.card {
+  background: var(--card); border-radius:1rem; padding:1.5rem;
+  border:1px solid #e5e7eb; box-shadow:0 8px 20px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover { transform: translateY(-5px); box-shadow:0 12px 25px rgba(0,0,0,0.1); }
+
+/* Skills bars */
+.skill-bar { background:#e5e7eb; border-radius:0.5rem; overflow:hidden; margin-top:0.5rem; }
+.skill-bar-inner {
+  height:10px; background: var(--primary); width:0%; border-radius:0.5rem;
+  animation: fillBar 2s forwards;
+}
+@keyframes fillBar { to { width: var(--width); } }
+
+/* Social links */
+.social a {
+  margin:0 0.5rem; font-size:1.5rem; color:var(--text);
+  transition: color 0.3s;
+}
+.social a:hover { color:var(--primary); }
+
+/* Footer */
+footer { text-align:center; padding:2rem; color:var(--muted); border-top:1px solid #e5e7eb; }
+
+@media(max-width:768px){ nav ul{ display:none; } }
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+<header>
+  <nav>
+    <strong>Harish S <br>Reg:7376252AD505</strong>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <img src="https://via.placeholder.com/150" alt="Harish S">
+  <h1>Harish S</h1>
+  <p>College Student at BIT | Web Developer | Creative & Responsive Websites</p>
+  <div class="social" style="margin-top:1rem;">
+    <a href="https://github.com/harishs" target="_blank"><i class="fab fa-github"></i></a>
+    <a href="https://linkedin.com/in/harishs" target="_blank"><i class="fab fa-linkedin"></i></a>
+    <a href="https://instagram.com/harishs" target="_blank"><i class="fab fa-instagram"></i></a>
+  </div>
+  <a class="btn" href="#projects">View Projects</a>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p style="color:var(--muted); max-width:700px; margin-top:1rem;">
+    I am a Computer Science student at <strong>BIT</strong>. I love designing creative, responsive websites and learning new technologies. My goal is to become a skilled web developer and work on real-world impactful projects.
+  </p>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid projects">
+    <div class="card">
+      <h3>Student Management System</h3>
+      <p style="color:var(--muted)">Manage student records, attendance, and marks efficiently.</p>
+      <p><strong>Tech:</strong> HTML, CSS</p>
+      <a href="#" target="_blank" style="color:var(--primary)">View Project</a>
+    </div>
+    <div class="card">
+      <h3>Personal Portfolio Website</h3>
+      <p style="color:var(--muted)">Showcase skills, projects, and contact information.</p>
+      <p><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+      <a href="#" target="_blank" style="color:var(--primary)">View Project</a>
+    </div>
+    <div class="card">
+      <h3>College Info System</h3>
+      <p style="color:var(--muted)">Display department, courses, and faculty info interactively.</p>
+      <p><strong>Tech:</strong> HTML, CSS</p>
+      <a href="#" target="_blank" style="color:var(--primary)">View Project</a>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="card">
+    <p>HTML</p>
+    <div class="skill-bar"><div class="skill-bar-inner" style="--width:90%"></div></div>
+  </div>
+  <div class="card">
+    <p>CSS</p>
+    <div class="skill-bar"><div class="skill-bar-inner" style="--width:85%"></div></div>
+  </div>
+  <div class="card">
+    <p>JavaScript</p>
+    <div class="skill-bar"><div class="skill-bar-inner" style="--width:75%"></div></div>
+  </div>
+  <div class="card">
+    <p>React (Basic)</p>
+    <div class="skill-bar"><div class="skill-bar-inner" style="--width:60%"></div></div>
+  </div>
+</section>
+
+<section id="achievements">
+  <h2>Certificates & Achievements</h2>
+  <div class="grid projects">
+    <div class="card">Certificate in Web Development - Coursera</div>
+    <div class="card">Winner, College Coding Competition</div>
+    <div class="card">Completed HTML/CSS Projects - BIT</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p style="margin-top:1rem; color:var(--muted)">Email: harishs@bit.edu.in</p>
+  <p style="color:var(--muted)">College: BIT</p>
+  <p>Portfolio: <a href="https://yourportfolio.example.com" target="_blank" style="color:var(--primary)">https://yourportfolio.example.com</a></p>
+</section>
+
+<footer>
+  © 2025 Harish S | BIT Portfolio
+</footer>
+
+<script>
+// Animate skill bars
+document.querySelectorAll('.skill-bar-inner').forEach(bar => {
+  let width = bar.style.getPropertyValue('--width');
+  setTimeout(()=>{ bar.style.width = width; }, 500);
+});
+</script>
+</body>
+</html>
